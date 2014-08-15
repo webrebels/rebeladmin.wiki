@@ -1,3 +1,6 @@
+![](https://www.webrebels.org/img/logo-webrebels.png)
+> This is the wiki where all our check lists and things reside. Add stuff you know is important to remember for any of the milestones in the timeline (or any other place).
+
 ## Timeline
 - September:  Site launch
 - September: Topic brainstorm
