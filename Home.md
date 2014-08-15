@@ -4,7 +4,7 @@
 - Web site launch
 - Speaker announcements
 - Ticket sales
-- Open Mic CFP
+- [Open Mic CFP](Open Mic CFP)
 - Open Mic
 - Conference day 1
 - Conference day 2
