@@ -8,6 +8,6 @@
 - Open Mic
 - Conference day 1
 - Conference day 2
-- Video launch
+- [Video launch]
 - Sponsor stats & thank you
 - Accounting
