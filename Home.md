@@ -1,46 +1,13 @@
---- September:  2015 Site launch
- |
- |
- |
- |
- |
---- Topic brainstorm
- |
- |
- |
- |
- |
- |
- |
----
- |
- |
- |
- |
- |
- |
- |
---- Open Mic
- |
- |
- |
- |
- |
- |
- |
---- Conference day 1
- |
- |
- |
- |
- |
- |
- |
---- Conference day 2
- |
- |
- |
- |
- |
- |
- |
+## Timeline
+- September:  Site launch
+- September: Topic brainstorm
+- Web site launch
+- Speaker announcements
+- Ticket sales
+- Open Mic CFP
+- Open Mic
+- Conference day 1
+- Conference day 2
+- Video launch
+- Sponsor stats & thank you
+- Accounting
