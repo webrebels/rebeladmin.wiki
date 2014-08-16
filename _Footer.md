@@ -1,1 +1,1 @@
-[Web Rebels website](https://www.webrebels.org) - [Our blog](http://webrebels.tumblr.com/)
+[Website](https://www.webrebels.org) - [Blog](http://webrebels.tumblr.com/) - [Flickr](https://www.flickr.com/photos/webrebels) - [Twitter](https://twitter.com/web_rebels) - [Videos](http://vimeo.com/webrebels)
