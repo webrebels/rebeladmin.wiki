@@ -1,0 +1,1 @@
+This is the [Web Rebels](https://www.webrebels.org) organizers wiki. Here is were we put stuff related to preparing for and hosting the event.
