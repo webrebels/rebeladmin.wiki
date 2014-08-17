@@ -6,7 +6,7 @@
 - September: Topic brainstorm
 - Web site launch
 - Speaker announcements
-- Ticket sales
+- [Ticket sales](Ticket sales)
 - [Open Mic CFP](Open Mic CFP)
 - Open Mic
 - Conference day 1
