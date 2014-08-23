@@ -13,6 +13,7 @@ In order to keep the costs under control, we prioritize the things we want to do
 * Level 3: Level 3 is the level where we get to do all the things we want to do. This is what we aim for when it comes to raising money.
 
 ## The spreadsheets
+
 ### Budget
 
 This is structured into the following sections (all the links are for the 2015 budget).
@@ -21,7 +22,7 @@ This is structured into the following sections (all the links are for the 2015 b
 * [Varying costs](https://docs.google.com/spreadsheet/ccc?key=0AsilDrOywuWVdF9UYUk0MFVrU05meFVJXzBMd2x0T3c&usp=drive_web#gid=1): the budget covered by the ticket price
 * [Ticket income](https://docs.google.com/spreadsheet/ccc?key=0AsilDrOywuWVdF9UYUk0MFVrU05meFVJXzBMd2x0T3c&usp=drive_web#gid=2): the estimate on ticket income, which contains the types of tickets and their price. The numbers here are used in the _varying costs_ sections
 
-* Sponsors
+### Sponsors
 
 This is the sheet used to keep track of the sponsors and how that's all going.
 
