@@ -8,7 +8,7 @@
 - Speaker announcements
 - [Ticket sales](Ticket sales)
 - [Open Mic CFP](Open Mic CFP)
-- Open Mic
+- [Open Mic - checklist](Open Mic - checklist)
 - Conference day 1
 - Conference day 2
 - [Publishing videos](Publishing videos)
