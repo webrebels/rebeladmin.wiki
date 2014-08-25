@@ -14,3 +14,7 @@
 - [Publishing videos](Publishing videos)
 - Sponsor stats & thank you
 - Accounting
+
+## Misc
+* [Budgeting](Budgeting)
+* [Techincal stuff](Techincal stuff)
