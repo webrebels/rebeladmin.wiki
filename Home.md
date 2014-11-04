@@ -18,3 +18,4 @@
 ## Misc
 * [Budgeting](Budgeting)
 * [Techincal stuff](Techincal stuff)
+* [How we share our profit with community groups](Sharing-the-profit)
