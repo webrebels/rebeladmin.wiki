@@ -1,7 +1,5 @@
 As a Tier 3 sponsor you are entitled to having a presence at the venue. We are open to suggestions and have a good track record for cooperating with our sponsors to make sure a maximum return while helping sponsors be apart of the conference experience.
 
-Below you can see some of the contributions our amazing sponsors came up with for previous conferences. Ranging from tons of cool devices, to ice cream and cup cakes. All of which was greatly appreciated by attendees and speakers.
-
 ## Guidelines
 There are some simple rules for sponsors having some kind of installation at the venue. These are to ensure a great experience for the attendees, speakers and sponsors:
 - When having an installation at the venue you can not remove it until after the last talk
