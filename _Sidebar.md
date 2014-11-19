@@ -1,1 +1,4 @@
-This is the [Web Rebels](https://www.webrebels.org) organizers wiki. Here is were we put stuff related to preparing for and hosting the event.
+* [Home](Home)
+* [Budgeting](Budgeting)
+** [Sharing the profit](Sharing the profit)
+* [Sponsors](Sponsors)
