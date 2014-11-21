@@ -4,16 +4,17 @@
 ## Timeline
 - September:  Site launch
 - September: Topic brainstorm
-- Web site launch
-- Speaker announcements
-- [Ticket sales](Ticket sales)
-- [Open Mic CFP](Open Mic CFP)
-- [Open Mic - checklist](Open Mic - checklist)
-- Conference day 1
-- Conference day 2
+- January: Web site launch
+- February: Speaker announcements
+- February/March: [Ticket sales](Ticket sales)
+- February/March:[Open Mic CFP](Open Mic CFP)
+- May: [Open Mic - checklist](Open Mic - checklist)
+- May: Conference day 1
+- May: Conference day 2
 - [Publishing videos](Publishing videos)
-- Sponsor stats & thank you
-- Accounting
+- June: Sponsor stats & thank you
+- June/July: Wrap up and retrospective
+- November/December: Accounting
 
 ## Misc
 * [Budgeting](Budgeting)
