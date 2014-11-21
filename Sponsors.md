@@ -8,3 +8,4 @@ Make sure to add the following info:
 * Contact person to put on the invoice
 * Organization number
 * Ask them to send a logo in vector format or high-res images
+* If they want to be added to the /sponsors page, they must supply a short text of "what ever they want". See the previous years sites for samples.
