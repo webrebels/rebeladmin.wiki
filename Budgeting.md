@@ -12,6 +12,12 @@ In order to keep the costs under control, we prioritize the things we want to do
 * Level 2: This is where we add more things like merchandising, gifts for speakers, party expenses, etc
 * Level 3: Level 3 is the level where we get to do all the things we want to do. This is what we aim for when it comes to raising money.
 
+## Calculating VAT
+
+We need to pay VAT on our ticket income and assets need to be set aside to pay for that in March/April the following year. The formula for calculating how much VAT we must pay is pretty simple:
+
+_Ticket income divided by 1,25 and multiply by 25%_
+
 ## The spreadsheets
 
 ### Budget
