@@ -5,6 +5,8 @@ Here is how we do budgeting, we split the cost estimates in two:
 This enables us to never get into financial problems if attendants were to drop, as long as we keep the fixed costs inline with the amount of money raised through sponsors.
 This way of structuring things prevents the organizers from having to put up money or run personal financial risk due to investing money in the conference.
 
+See [Accounting](../Accounting) for details on financial reporting.
+
 ## Structuring the fixed costs budget
 
 In order to keep the costs under control, we prioritize the things we want to do for the conference into three levels. This enables us to have clear goals for raising sponsorship money. Each level is a new milestone and it eases communication about where we're at.
