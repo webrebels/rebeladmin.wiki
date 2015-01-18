@@ -1,3 +1,5 @@
+Open Mic submissions are to be sent to: openmic@webrebels.org
+It gets sent to the collaborative inbox for everyone to see.
 
 ### Speaker invite email
 Here are things which must be in the email:
@@ -12,3 +14,4 @@ Info required from the speaker:
 * Email
 * Phone number - in case we need to contact you on the day of the event
 * Twitter handle / GitHub - optional
+
