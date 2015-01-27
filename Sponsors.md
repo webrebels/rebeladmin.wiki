@@ -12,4 +12,4 @@ Make sure to add the following info:
 
 ## Invoices abroad
 
-Send Regning does not support sending invoices in foreign currencies, therefor we invoice them manually using the [WR invoice template|https://docs.google.com/document/d/1Po2gU6AR3QCNoybOzOgr3tW9tLoijJhIMcBl0ALtYB8/].
+Send Regning does not support sending invoices in foreign currencies, therefor we invoice them manually using the [WR invoice template](https://docs.google.com/document/d/1Po2gU6AR3QCNoybOzOgr3tW9tLoijJhIMcBl0ALtYB8/).
