@@ -8,4 +8,6 @@ Then save the website down by with _wget_:
 
    ```wget --recursive --no-clobber --page-requisites --html-extension --convert-links --restrict-file-names=windows --no-parent http://localhost:8000```
 * Then you must edit out any script issues which might occur
-* Push it up to GitHub
+* Add the file CNAME with the following contents: ```<year>.webrebels.org```
+* Push the gh-pages branch to github
+* Update CNAME records on NameCheap. Subdomain is the year and URL is _webrebels.github.io._
