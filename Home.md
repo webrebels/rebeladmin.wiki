@@ -12,6 +12,11 @@
 * [Sponsors info](Sponsors)
  * [Tier 3 agreement](Info sheet for Tier 3 sponsors)
 
+### Ticket sales
+
+* [Ticket sales](ticket-sales)
+ * [Refunds](refunds)
+
 ## Organizing timeline
 
 This is a basic outline on what activities we have during the year:
