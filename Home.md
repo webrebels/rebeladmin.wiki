@@ -2,6 +2,8 @@
 > This is the wiki where all our check lists and things reside. Add stuff you know is important to remember for any of the milestones in the timeline (or any other place).
 
 ## About the conference
+
+* [Our-Rules](Our-Rules)
 * [Budgeting](Budgeting)
  * [How we share our profit with community groups](Sharing-the-profit)
  * [Refunds for expenses (organizers)](refunds)
