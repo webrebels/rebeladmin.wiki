@@ -1,3 +1,4 @@
+[Wiki home](Home)
 * [webrebels.org](https://www.webrebels.org)
 * [Twitter](https://twitter.com/web_rebels)
 * [Tumblr](http://webrebels.tumblr.com/)
