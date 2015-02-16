@@ -1,4 +1,4 @@
-* [Website](https://www.webrebels.org)
+* [webrebels.org](https://www.webrebels.org)
 * [Twitter](https://twitter.com/web_rebels)
 * [Tumblr](http://webrebels.tumblr.com/)
 * [Vimeo](https://vimeo.com/webrebels)
