@@ -4,6 +4,7 @@
 ## About the conference
 * [Budgeting](Budgeting)
  * [How we share our profit with community groups](Sharing-the-profit)
+ * [Refunds for expenses (organizers)](refunds)
 * [Onboarding New Organizers](Onboarding New Organizers)
 * [Techincal stuff](Techincal stuff)
 
@@ -15,7 +16,6 @@
 ### Ticket sales
 
 * [Ticket sales](ticket-sales)
- * [Refunds](refunds)
 
 ## Organizing timeline
 
