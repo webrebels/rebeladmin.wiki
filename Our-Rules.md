@@ -1,4 +1,4 @@
-* 30% of any profit made during the conference must be made available to community groups in Norway
+* 30% of any profit made during the conference must be made available to community groups in Norway, read [details about how we share the profits](Sharing the profit)
 * The profit made from the conference can only be used for next years conference. This is a requirement for the type of organization that the Web Rebels is [see brreg.no](http://w2.brreg.no/enhet/sok/detalj.jsp?orgnr=997686659)
 * All financial information for a year must be made available online
 * The conference should always have a local feeling to it
