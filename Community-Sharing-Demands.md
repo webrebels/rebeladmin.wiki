@@ -1,6 +1,6 @@
 ## What we cover and how to apply
 
-Here is what we cover. If what you think of is not on the list, we're not covering it.
+Community groups who contribute in our sharing of the profit can expect us to cover the following. If what you think of is not on the list, we're not covering it.
 * Costs for a speakers travel to and from the event
 * Accommodation for the speaker
 * Fee for having a meet up registered at meetup.com
