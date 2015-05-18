@@ -18,6 +18,7 @@
 ### Ticket sales
 
 * [Ticket sales](ticket-sales)
+* [Refund policy](TicketRefunds)
 
 ## Organizing timeline
 
