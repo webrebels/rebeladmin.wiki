@@ -1,0 +1,2 @@
+We don't give refunds to people who happen to not be able to make it.
+Instead we can help people promote a sale of their ticket. This way we don't have to keep a list of people who wants tickets if they're available.
