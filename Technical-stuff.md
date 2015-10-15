@@ -7,7 +7,7 @@
 * Source code: GitHub
 * Email: MailChimp & Mandrill and Google Groups Shared Inbox
 
-# Configruing Google Groups
+# Configruing Google Groups Shared inbox with Domain registrar email forwarding
 
 To prevent emails dying in personal inboxes, it is a great option to setup a Google Group as a _shared inbox_. This means that everyone sees all emails coming to an address. It provides transparency and it enables more than just one individual to answer emails in case or someone not being able to answer right away.
 
