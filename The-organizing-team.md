@@ -1,3 +1,6 @@
+In general everyone can contribute where they want to, but the names of the people here are the ones who's leading the efforts within each section.
+This is just a page to help make new people easier get up to speed on how we organize our efforts.
+
 * Budgeting and accounting: [Anders](https://github.com/Andersos)
 * Tickets & payment systems: [Anders](https://github.com/Andersos)
 * Sponsors: [Espen](http://github.com/leftieFriele)
