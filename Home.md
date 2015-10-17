@@ -4,6 +4,7 @@
 ## About the conference
 
 * [Our-Rules](Our-Rules)
+* [The organizing team](The organizing team)
 * [Budgeting](Budgeting)
  * [How we share our profit with community groups](Sharing-the-profit)
  * [Refunds for expenses (organizers)](refunds)
