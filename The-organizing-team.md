@@ -21,6 +21,6 @@ This is just a page to help make new people easier get up to speed on how we org
 * Venue contact: [Richard](https://github.com/digitalsadhu)
 * Techincal wizard: [Sveinung](https://github.com/sveisvei)
 * Photography: [Gregers](https://github.com/gregersrygg)
-* Registration day 1: Espen, Anders
+* Registration day 1: [Espen](http://github.com/leftieFriele), @Andersos
 * Video contact: [Sveinung](https://github.com/sveisvei)
 * Scholarship contact: [Espen](http://github.com/leftieFriele)
