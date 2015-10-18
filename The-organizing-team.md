@@ -9,5 +9,8 @@ This is just a page to help make new people easier get up to speed on how we org
 * Attendee communication (email, twitter, blog): [Espen](http://github.com/leftieFriele), [Trygve](https://github.com/trygve-lie)
 * Website: [Elisabeth](https://github.com/elisabethirgens) and everyone who wants to pitch in
 * Design: [Elisabeth](https://github.com/elisabethirgens)
-* Merchandise (t-shirts, stickers, etc): Trygve, Espen
-
+* Merchandise (t-shirts, stickers, etc): [Trygve](https://github.com/trygve-lie), [Espen](http://github.com/leftieFriele)
+* Social events: VACACNT
+* Scolarship: [Espen](http://github.com/leftieFriele)
+* Venue decorations: VACANT
+ 
