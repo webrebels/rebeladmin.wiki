@@ -1,11 +1,12 @@
 # Thrid party services
-* Hosting: Modulus
-* DNS: NameCheap,
-* Video hosting: YouTube
-* Billing: Sendregning.no
-* Tickets: Tito.io and Stripe
-* Source code: GitHub
-* Email: MailChimp & Mandrill and Google Groups Shared Inbox
+
+* Hosting: [Modulus](https://modulus.io/)
+* DNS: [NameCheap](https://www.namecheap.com/) and [Domeneshop](https://www.domeneshop.no/),
+* Video hosting: [YouTube](https://www.youtube.com/channel/UCM9cTs_C0PmTlHXTNrqTpnw) kontor@webrebels.org
+* Billing: [Sendregning.no](https://www.sendregning.no/)
+* Tickets: [Tito.io](https://ti.to/) and [Stripe](https://stripe.com/no)
+* Source code: [GitHub](https://github.com/webrebels)
+* Email: [MailChimp](http://mailchimp.com/) & Mandrill and Google Groups Shared Inbox
 
 # Configruing Google Groups Shared inbox with Domain registrar email forwarding
 
