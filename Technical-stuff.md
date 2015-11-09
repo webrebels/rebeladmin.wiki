@@ -2,7 +2,7 @@
 
 * Hosting: [Modulus](https://modulus.io/)
 * DNS: [NameCheap](https://www.namecheap.com/) and [Domeneshop](https://www.domeneshop.no/),
-* Video hosting: [YouTube](https://www.youtube.com/channel/UCM9cTs_C0PmTlHXTNrqTpnw) kontor@webrebels.org
+* Video hosting: [YouTube](https://www.youtube.com/channel/UCM9cTs_C0PmTlHXTNrqTpnw) - kontor@webrebels.org
 * Billing: [Sendregning.no](https://www.sendregning.no/)
 * Tickets: [Tito.io](https://ti.to/) and [Stripe](https://stripe.com/no)
 * Source code: [GitHub](https://github.com/webrebels)
