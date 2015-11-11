@@ -1,3 +1,3 @@
-Place|URL|Username
+Place | URL | Username
 ------------- | -------------
-Tumblr|http://webrebels.tumblr.com/|kontor@webrebels.org
+Tumblr | http://webrebels.tumblr.com/ | kontor@webrebels.org
