@@ -1,4 +1,4 @@
-# Thrid party services see https://github.com/webrebels/rebeladmin/wiki/Accounts
+Thrid party services see https://github.com/webrebels/rebeladmin/wiki/Accounts
 
 # Configruing Google Groups Shared inbox with Domain registrar email forwarding
 
