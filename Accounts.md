@@ -1,2 +1,3 @@
-||Place||URL||Username||
-|Tumblr|http://webrebels.tumblr.com/|kontor@webrebels.org|
+Place|URL|Username
+------------- | -------------
+Tumblr|http://webrebels.tumblr.com/|kontor@webrebels.org
