@@ -3,7 +3,7 @@ As a Tier 3 sponsor you are entitled to having a presence at the venue. We are o
 ## Guidelines
 There are some simple rules for sponsors having some kind of installation at the venue. These are to ensure a great experience for the attendees, speakers and sponsors:
 - When having an installation at the venue you can not remove it until after the last talk
-- You get a maximum of 3 tickets which you can rotate on different people to man your installation / spot, in addition to your 2 complimentary tickets
+- You get a maximum of 3 tickets which you can rotate on different people to man your installation / spot, in addition to your 4 complimentary tickets
 - If you need to put something up in terms of decoration you need to provide ways of making sure it is possible. You will get to view the venue in advance so you can make preparations
 - All sponsors must follow our [Code of Conduct](http://jsconf.com/codeofconduct.html).
 
