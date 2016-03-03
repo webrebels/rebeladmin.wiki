@@ -1,2 +1,5 @@
-We don't give refunds to people who happen to not be able to make it.
-Instead we can help people promote a sale of their ticket. This way we don't have to keep a list of people who wants tickets if they're available.
+We don't give refunds for tickets to people who are not be able to make it.
+
+We keep no short list of people who want tickets when they become available. 
+
+What we do provide is to help promote the sale of the ticket by advertising it on Twitter or similar.
