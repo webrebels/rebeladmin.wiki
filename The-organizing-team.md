@@ -8,7 +8,7 @@ This is just a page to help make new people easier get up to speed on how we org
 * Speakers: [Trygve](https://github.com/trygve-lie) and [Bodil]()
 * Venues and all third party reservations for catering etc: [Richard](https://github.com/digitalsadhu)
 * Attendee communication (email, twitter, blog): [Espen](http://github.com/leftieFriele), [Trygve](https://github.com/trygve-lie)
-* Website: [Elisabeth](https://github.com/elisabethirgens) and everyone who wants to pitch in
+* Website: everyone who wants to pitch in
 * Design: VACANT
 * Merchandise (t-shirts, stickers, etc): [Trygve](https://github.com/trygve-lie), [Espen](http://github.com/leftieFriele)
 * Social events: [Alexandra](https://github.com/troubalex)
