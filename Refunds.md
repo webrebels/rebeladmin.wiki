@@ -4,7 +4,7 @@ Here is what's needed to refund, we know this seems like work and we apologize b
 
 1.  Fill out the [refund schema](https://docs.google.com/spreadsheet/ccc?key=0AsilDrOywuWVdHNBNzFVMWpYbXo1akphbUJIU0VxT2c#gid=0)
 1.  Then send the following to the Financial Person (or meet for coffee as we need the dead trees version)
- 1.  Original of the receipt for the purchase (if not a copy is better than nothing)
+ 1.  Original of the receipt for the purchase (if not a copy or image is better than nothing)
  1.  The refund schema, signed by you
 
 
