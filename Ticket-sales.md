@@ -15,6 +15,7 @@
 * Allergies or special requirements (optional)
 * Twitter / Github handle (optional)
 * CoC acceptance (optional)
+
 ## The day before
 List of things to make sure everything is OK:
 * Make sure the opening date / time is correct
