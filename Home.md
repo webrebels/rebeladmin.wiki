@@ -34,6 +34,7 @@ This is a basic outline on what activities we have during the year:
  - [Open Mic CFP](Open Mic CFP)
 - May:
  - [Open Mic - checklist](Open Mic - checklist)
+ - [Preparation-day](Preparation-day)
  - Conference day 1
  - Conference day 2
  - [Publishing videos](Publishing videos)
