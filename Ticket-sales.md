@@ -6,12 +6,14 @@
 
 ## Information to collect
 
-* Full name
-* Email
-* Country
-* City
-* T-shirt size
-* Phone (in the case of an emergency, we promise not to pass it on or use it for anything else)
+The fields below _must_ be mandatory.
+
+* Full name (mandatory)
+* Email (mandatory)
+* Country (mandatory), to learn about where attendees come from
+* City (mandatory), to learn about local geography in Norway
+* T-shirt size (mandatory)
+* Phone  (mandatory), in the case of an emergency, we promise not to pass it on or use it for anything else
 * Allergies or special requirements (optional)
 * Twitter / Github handle (optional)
 * CoC acceptance (optional)
