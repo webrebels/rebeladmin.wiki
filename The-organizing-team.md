@@ -4,7 +4,7 @@ This is just a page to help make new people easier get up to speed on how we org
 ## Before the conference starts:
 * Budgeting and accounting: [Anders](https://github.com/Andersos)
 * Tickets & payment systems: [Anders](https://github.com/Andersos)
-* Sponsors: [Espen](http://github.com/leftieFriele) - VACANT for 2017 
+* Sponsors: [Espen](http://github.com/leftieFriele) - 2017 maybe Anders =) 
 * Speakers: [Trygve](https://github.com/trygve-lie) and [Bodil]()
 * Venues and all third party reservations for catering etc: [Richard](https://github.com/digitalsadhu)
 * Attendee communication (email, twitter, blog): [Espen](http://github.com/leftieFriele), [Trygve](https://github.com/trygve-lie)
