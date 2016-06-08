@@ -19,8 +19,8 @@ This is just a page to help make new people easier get up to speed on how we org
 * Speakers contact: [Trygve](https://github.com/trygve-lie)
 * Sponsors contact: [Espen](http://github.com/leftieFriele)
 * Venue contact: [Richard](https://github.com/digitalsadhu)
-* Techincal wizard: @klette
-* Photography: @Trygve-lie
+* Techincal wizard: [Klette](https://github.com/klette)
+* Photography: [Trygve](https://github.com/trygve-lie)
 * Registration day 1: [Espen](http://github.com/leftieFriele), [Anders](https://github.com/Andersos)
 * Video contact: [Sveinung](https://github.com/sveisvei)
 * Scholarship contact: [Espen](http://github.com/leftieFriele)
