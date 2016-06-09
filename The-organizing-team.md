@@ -22,5 +22,5 @@ This is just a page to help make new people easier get up to speed on how we org
 * Techincal wizard: [Klette](https://github.com/klette)
 * Photography: [Trygve](https://github.com/trygve-lie)
 * Registration day 1: [Espen](http://github.com/leftieFriele), [Anders](https://github.com/Andersos)
-* Video contact: [Sveinung](https://github.com/sveisvei)
+* Video contact: [Trygve](https://github.com/trygve-lie)
 * Scholarship contact: [Espen](http://github.com/leftieFriele)
