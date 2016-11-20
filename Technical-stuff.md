@@ -6,8 +6,6 @@ To prevent emails dying in personal inboxes, it is a great option to setup a Goo
 
 # Archiving old sites
 
-The [archive project|https://github.com/webrebels/web-rebels-archive] is what hosts our projects. It is this way due to the lack of TLS support on gh-pages.
-
 First off, create a _gh-pages_ branch in the conference year repo.
 
 Then save the website down by with _wget_:
@@ -20,3 +18,8 @@ Then save the website down by with _wget_:
 * Add the file CNAME with the following contents: ```<year>.webrebels.org```
 * Push the gh-pages branch to github
 * Update CNAME records on NameCheap. Subdomain is the year and URL is _webrebels.github.io._
+
+Now we need to add this to The [archive project|https://github.com/webrebels/web-rebels-archive] is what hosts our projects. It is this way due to the lack of TLS support on gh-pages.
+
+Just look at the source and add the new site like the others. Then push + deploy and it's all good!
+
