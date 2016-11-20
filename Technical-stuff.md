@@ -19,7 +19,7 @@ Then save the website down by with _wget_:
 * Push the gh-pages branch to github
 * Update CNAME records on NameCheap. Subdomain is the year and URL is _webrebels.github.io._
 
-Now we need to add this to The [archive project|https://github.com/webrebels/web-rebels-archive] is what hosts our projects. It is this way due to the lack of TLS support on gh-pages.
+Now we need to add this to The [archive project](https://github.com/webrebels/web-rebels-archive) is what hosts our projects. It is this way due to the lack of TLS support on gh-pages.
 
 Just look at the source and add the new site like the others. Then push + deploy and it's all good!
 
