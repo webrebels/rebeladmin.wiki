@@ -6,6 +6,8 @@ To prevent emails dying in personal inboxes, it is a great option to setup a Goo
 
 # Archiving old sites
 
+The [archive project|https://github.com/webrebels/web-rebels-archive] is what hosts our projects. It is this way due to the lack of TLS support on gh-pages.
+
 First off, create a _gh-pages_ branch in the conference year repo.
 
 Then save the website down by with _wget_:
