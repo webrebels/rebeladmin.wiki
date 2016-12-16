@@ -21,5 +21,7 @@ Then save the website down by with _wget_:
 
 Now we need to add this to The [archive project](https://github.com/webrebels/web-rebels-archive) is what hosts our projects. It is this way due to the lack of TLS support on gh-pages.
 
-Just look at the source and add the new site like the others. Then push + deploy and it's all good!
+Just look at the source and add the new site like the others. Then push + deploy!
+
+Log on to Modulus. Go to the `WEB-REBELS-ARCHIVE` application, go to `Administration` and under `Custom domains` add the host name for the archived site: `<year>.webrebels.org` and save.
 
