@@ -16,7 +16,7 @@ The fields below _must_ be mandatory.
 * Phone  (mandatory), in the case of an emergency, we promise not to pass it on or use it for anything else
 * Allergies or special requirements (optional)
 * Twitter / Github handle (optional)
-* CoC acceptance (optional)
+* CoC acceptance (mandatory)
 
 ## The day before
 List of things to make sure everything is OK:
