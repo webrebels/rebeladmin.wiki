@@ -1,0 +1,1 @@
+New sponsors has to pay before getting any of the perks but old sponsors is sufficient to have committed to a package
