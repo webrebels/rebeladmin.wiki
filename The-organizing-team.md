@@ -1,26 +1,10 @@
 In general everyone can contribute where they want to, but the names of the people here are the ones who's leading the efforts within each section.
 This is just a page to help make new people easier get up to speed on how we organize our efforts.
 
-## Before the conference starts:
-* Budgeting and accounting: [Anders](https://github.com/Andersos)
-* Tickets & payment systems: [Anders](https://github.com/Andersos)
-* Sponsors: [Espen](http://github.com/leftieFriele) - 2017 maybe Anders =) 
-* Speakers: [Trygve](https://github.com/trygve-lie) and [Bodil]()
-* Venues and all third party reservations for catering etc: [Richard](https://github.com/digitalsadhu)
-* Attendee communication (email, twitter, blog): [Espen](http://github.com/leftieFriele), [Trygve](https://github.com/trygve-lie)
-* Website: everyone who wants to pitch in
-* Design: VACANT
-* Merchandise (t-shirts, stickers, etc): [Trygve](https://github.com/trygve-lie), [Espen](http://github.com/leftieFriele)
-* Social events: [Alexandra](https://github.com/troubalex)
-* Scolarship: [Espen](http://github.com/leftieFriele)
-* Venue decorations: VACANT
-
-## During the event
-* Speakers contact: [Trygve](https://github.com/trygve-lie)
-* Sponsors contact: [Espen](http://github.com/leftieFriele)
-* Venue contact: [Richard](https://github.com/digitalsadhu)
-* Techincal wizard: [Klette](https://github.com/klette)
-* Photography: [Trygve](https://github.com/trygve-lie)
-* Registration day 1: [Espen](http://github.com/leftieFriele), [Anders](https://github.com/Andersos)
-* Video contact: [Trygve](https://github.com/trygve-lie)
-* Scholarship contact: [Espen](http://github.com/leftieFriele)
+# Web Rebels board elected 2018
+Styrets leder: Trygve Lie
+Økonomiansvarlig: Anders Olsen Sandvik
+PR ansvarlig: Alexandra Leisse
+Booking ansvarlig: Richard Walker
+Web ansvarlig: Max Brosnahan
+Innkjøpsansvarlig Agneta Nilsson
